@@ -1,0 +1,599 @@
+{
+  "version": 3,
+  "id": "twinkle",
+  "title": "小星星 · 电子改编",
+  "subtitle": "代码打字音游 · C 大调 128 BPM",
+  "difficulty": "进阶",
+  "blurb": "把小星星改成四踩电子舞曲：前半段四分音符，后半段整体提速一倍。旋律就是鼓点，落下的每个字都踩在一个音上。",
+  "bpm": 128,
+  "beatsPerBar": 4,
+  "countInBeats": 8,
+  "tailBeats": 8,
+  "drums": {
+    "kick": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "snare": [
+      1,
+      3
+    ],
+    "hat": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5,
+      3,
+      3.5
+    ]
+  },
+  "music": {
+    "leadBeats": 4,
+    "fallAccel": 0.3,
+    "melody": [
+      {
+        "beat": 8,
+        "midi": 60,
+        "durBeats": 1
+      },
+      {
+        "beat": 9,
+        "midi": 60,
+        "durBeats": 1
+      },
+      {
+        "beat": 10,
+        "midi": 67,
+        "durBeats": 1
+      },
+      {
+        "beat": 11,
+        "midi": 67,
+        "durBeats": 1
+      },
+      {
+        "beat": 12,
+        "midi": 69,
+        "durBeats": 1
+      },
+      {
+        "beat": 13,
+        "midi": 69,
+        "durBeats": 1
+      },
+      {
+        "beat": 14,
+        "midi": 67,
+        "durBeats": 2
+      },
+      {
+        "beat": 16,
+        "midi": 65,
+        "durBeats": 1
+      },
+      {
+        "beat": 17,
+        "midi": 65,
+        "durBeats": 1
+      },
+      {
+        "beat": 18,
+        "midi": 64,
+        "durBeats": 1
+      },
+      {
+        "beat": 19,
+        "midi": 64,
+        "durBeats": 1
+      },
+      {
+        "beat": 20,
+        "midi": 62,
+        "durBeats": 1
+      },
+      {
+        "beat": 21,
+        "midi": 62,
+        "durBeats": 1
+      },
+      {
+        "beat": 22,
+        "midi": 60,
+        "durBeats": 2
+      },
+      {
+        "beat": 24,
+        "midi": 67,
+        "durBeats": 1
+      },
+      {
+        "beat": 25,
+        "midi": 67,
+        "durBeats": 1
+      },
+      {
+        "beat": 26,
+        "midi": 65,
+        "durBeats": 1
+      },
+      {
+        "beat": 27,
+        "midi": 65,
+        "durBeats": 1
+      },
+      {
+        "beat": 28,
+        "midi": 64,
+        "durBeats": 1
+      },
+      {
+        "beat": 29,
+        "midi": 64,
+        "durBeats": 1
+      },
+      {
+        "beat": 30,
+        "midi": 62,
+        "durBeats": 2
+      },
+      {
+        "beat": 32,
+        "midi": 67,
+        "durBeats": 1
+      },
+      {
+        "beat": 33,
+        "midi": 67,
+        "durBeats": 1
+      },
+      {
+        "beat": 34,
+        "midi": 65,
+        "durBeats": 1
+      },
+      {
+        "beat": 35,
+        "midi": 65,
+        "durBeats": 1
+      },
+      {
+        "beat": 36,
+        "midi": 64,
+        "durBeats": 1
+      },
+      {
+        "beat": 37,
+        "midi": 64,
+        "durBeats": 1
+      },
+      {
+        "beat": 38,
+        "midi": 62,
+        "durBeats": 2
+      },
+      {
+        "beat": 40,
+        "midi": 60,
+        "durBeats": 1
+      },
+      {
+        "beat": 41,
+        "midi": 60,
+        "durBeats": 1
+      },
+      {
+        "beat": 42,
+        "midi": 67,
+        "durBeats": 1
+      },
+      {
+        "beat": 43,
+        "midi": 67,
+        "durBeats": 1
+      },
+      {
+        "beat": 44,
+        "midi": 69,
+        "durBeats": 1
+      },
+      {
+        "beat": 45,
+        "midi": 69,
+        "durBeats": 1
+      },
+      {
+        "beat": 46,
+        "midi": 67,
+        "durBeats": 2
+      },
+      {
+        "beat": 48,
+        "midi": 65,
+        "durBeats": 1
+      },
+      {
+        "beat": 49,
+        "midi": 65,
+        "durBeats": 1
+      },
+      {
+        "beat": 50,
+        "midi": 64,
+        "durBeats": 1
+      },
+      {
+        "beat": 51,
+        "midi": 64,
+        "durBeats": 1
+      },
+      {
+        "beat": 52,
+        "midi": 62,
+        "durBeats": 1
+      },
+      {
+        "beat": 53,
+        "midi": 62,
+        "durBeats": 1
+      },
+      {
+        "beat": 54,
+        "midi": 60,
+        "durBeats": 2
+      },
+      {
+        "beat": 58,
+        "midi": 60,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 58.5,
+        "midi": 60,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 59,
+        "midi": 67,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 59.5,
+        "midi": 67,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 60,
+        "midi": 69,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 60.5,
+        "midi": 69,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 61,
+        "midi": 67,
+        "durBeats": 1
+      },
+      {
+        "beat": 62,
+        "midi": 65,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 62.5,
+        "midi": 65,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 63,
+        "midi": 64,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 63.5,
+        "midi": 64,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 64,
+        "midi": 62,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 64.5,
+        "midi": 62,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 65,
+        "midi": 60,
+        "durBeats": 1
+      },
+      {
+        "beat": 66,
+        "midi": 67,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 66.5,
+        "midi": 67,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 67,
+        "midi": 65,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 67.5,
+        "midi": 65,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 68,
+        "midi": 64,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 68.5,
+        "midi": 64,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 69,
+        "midi": 62,
+        "durBeats": 1
+      },
+      {
+        "beat": 70,
+        "midi": 67,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 70.5,
+        "midi": 67,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 71,
+        "midi": 65,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 71.5,
+        "midi": 65,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 72,
+        "midi": 64,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 72.5,
+        "midi": 64,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 73,
+        "midi": 62,
+        "durBeats": 1
+      },
+      {
+        "beat": 74,
+        "midi": 60,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 74.5,
+        "midi": 60,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 75,
+        "midi": 67,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 75.5,
+        "midi": 67,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 76,
+        "midi": 69,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 76.5,
+        "midi": 69,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 77,
+        "midi": 67,
+        "durBeats": 1
+      },
+      {
+        "beat": 78,
+        "midi": 65,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 78.5,
+        "midi": 65,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 79,
+        "midi": 64,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 79.5,
+        "midi": 64,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 80,
+        "midi": 62,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 80.5,
+        "midi": 62,
+        "durBeats": 0.5
+      },
+      {
+        "beat": 81,
+        "midi": 60,
+        "durBeats": 1
+      }
+    ],
+    "bass": {
+      "notes": [
+        36,
+        36,
+        41,
+        36,
+        41,
+        36,
+        43,
+        36
+      ],
+      "stepBeats": 1,
+      "durBeats": 0.8,
+      "gain": 0.3
+    },
+    "noteHits": false,
+    "noteHitScale": []
+  },
+  "phrases": [
+    {
+      "code": "const stars = 42;",
+      "startBeat": 8,
+      "onsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "code": "let gap = 24, i = 0;",
+      "startBeat": 24,
+      "onsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "code": "p.x = gap * i + 9.5;",
+      "startBeat": 40,
+      "onsets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "code": "x = 9 * sin(t) + 11;",
+      "startBeat": 58,
+      "onsets": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        4,
+        4.5,
+        5,
+        5.5,
+        6,
+        6.5,
+        7
+      ]
+    },
+    {
+      "code": "y = 9 * cos(t) - 11;",
+      "startBeat": 66,
+      "onsets": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        4,
+        4.5,
+        5,
+        5.5,
+        6,
+        6.5,
+        7
+      ]
+    },
+    {
+      "code": "star(x,y,s*2);",
+      "startBeat": 74,
+      "onsets": [
+        0,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        4,
+        4.5,
+        5,
+        5.5,
+        6,
+        6.5,
+        7
+      ]
+    }
+  ]
+}
